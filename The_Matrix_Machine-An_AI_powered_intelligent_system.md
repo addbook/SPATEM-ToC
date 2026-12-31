@@ -13,7 +13,7 @@
 
 - 表示系统是用于传递，同时严格的表示系统通过一个表示转译机器可以实现一个实体，这个实体是表示系统的具体表现。
 - 表示系统以及转译系统需要有严谨的
-- 碳基生命的DNA是一种严格的代码体系，人类的语言是一种代码系统
+- 碳基生命的DNA是一种严格的代码表示系统，人类的语言是一种代码表示系统
 - 代码通过转移得到实体这个过程是类似Boot的过程，可以简称为 “转译引导实体生成”（Transpilation-Bootstrapped Entity Generation），缩写为 TBEG。如果更强调“类 Boot 过程”的简洁感，也可以叫 “转译引导”（Transpilation Bootstrap），缩写为 TB
 - TEBG具有稳定性和一致性，与之对比的是环境的随机性，同时TEBG-Machine需要对抗环境的不稳定性
 - Inner-body System与 Outter-body的稳定性形成差异，Inner-body System是有规律的，相对稳定的
